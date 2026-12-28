@@ -62,3 +62,7 @@ Desktop.ini
 /docs/PHASES.md
 /docs/PRD.md
 /docs/REQUIREMENTS.md
+/docs/COMPLETED_PHASES_REFERENCE.md
+# Private AI assistant configuration
+mobile-app/.claude/
+mobile-app/.claude/
