@@ -55,3 +55,10 @@ yarn-error.log
 # OS
 .DS_Store
 Desktop.ini
+# Private internal documentation (keep locally, exclude from GitHub)
+/docs/API_KEYS.md
+/docs/DEPLOY.md
+/docs/PHASE11_URBANLENS_NOW.md
+/docs/PHASES.md
+/docs/PRD.md
+/docs/REQUIREMENTS.md
